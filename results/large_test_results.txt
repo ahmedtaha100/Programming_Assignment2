@@ -1,0 +1,53 @@
+Large Test Results
+============================================================
+
+Test n=50
+  Pattern x: 10110
+  Pattern y: 0011
+  Signal (first 50): 101100011101100011101100011101100011101100011...
+  Result: True
+  Comparisons: 138
+  DP Operations: 90
+  Total: 228
+----------------------------------------
+
+Test n=100
+  Pattern x: 10110
+  Pattern y: 0011
+  Signal (first 50): 10110001110110001110110001110110001110110001110110...
+  Result: True
+  Comparisons: 306
+  DP Operations: 198
+  Total: 504
+----------------------------------------
+
+Test n=200
+  Pattern x: 10110
+  Pattern y: 0011
+  Signal (first 50): 10110001110110001110110001110110001110110001110110...
+  Result: True
+  Comparisons: 614
+  DP Operations: 396
+  Total: 1010
+----------------------------------------
+
+Test n=500
+  Pattern x: 10110
+  Pattern y: 0011
+  Signal (first 50): 10110001110110001110110001110110001110110001110110...
+  Result: True
+  Comparisons: 1538
+  DP Operations: 990
+  Total: 2528
+----------------------------------------
+
+Test n=1000
+  Pattern x: 10110
+  Pattern y: 0011
+  Signal (first 50): 10110001110110001110110001110110001110110001110110...
+  Result: True
+  Comparisons: 3106
+  DP Operations: 1998
+  Total: 5104
+----------------------------------------
+
